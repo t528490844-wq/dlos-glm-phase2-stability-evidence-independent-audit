@@ -1,0 +1,29 @@
+{
+ "schema": ".../historical-matrix-crosscheck/v1",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT",
+ "checked_at_utc": "2026-12-28T17:53:37.651058+00:00",
+ "matrix_path": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Round03-Phase2-STABILITY-EVIDENCE-FREEZE-01\\input\\11-tests\\acceptance-matrix.md",
+ "matrix_sha256": "6552e573de20d7ceaa7d0ec055696c3a78bc659a9318086bdec99e9835e86fa8",
+ "record_rows_parsed": 37,
+ "unique_ids": 37,
+ "duplicates": 0,
+ "status_counts": {
+  "PASS": 29,
+  "PARTIAL": 4,
+  "FAIL": 0,
+  "BLOCKED": 0,
+  "NOT_EXECUTED": 4
+ },
+ "matches_taskbook_claim": true,
+ "E3_row": "E3 | 8h 稳定性长测 | NOT_EXECUTED（四次部分运行，不累计不冒充）",
+ "E4_row": "E4 | 异常恢复 | NOT_EXECUTED（无有效观测样本）",
+ "stale_prose_summary_finding": "the matrix file contains an older prose summary line ('PASS：32 · NOT_EXECUTED：3') inconsistent with its own 37 record rows; rows are authoritative and match the taskbook claim exactly (LOW finding)",
+ "manual_visual_acceptance": {
+  "in_matrix": false,
+  "in_freeze_package": false,
+  "status_in_historical_verdict_reports": "INCOMPLETE",
+  "note": "manual visual life-feel acceptance is NOT one of the 37 matrix rows and has no record inside this freeze; its INCOMPLETE status is carried by historical audit verdict reports; Owner decision pending"
+ },
+ "unauthorized_modifications_found": false,
+ "verdict_G_HISTORICAL_MATRIX_CROSSCHECK": "PASS"
+}

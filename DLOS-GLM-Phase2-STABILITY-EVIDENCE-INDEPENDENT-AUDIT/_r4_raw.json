@@ -1,0 +1,372 @@
+{
+ "run4": {
+  "file_count": 17,
+  "files": [
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/COMPLETION-NOTE.json",
+    "bytes": 2118,
+    "sha256": "68e920a539b9d28968f4b2155c47cee4d027e9bf04bcf82d1cb13ac0e8d29784",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/checkpoints.jsonl",
+    "bytes": 14951,
+    "sha256": "398e5db730b8130867f593dfcbbeb532c07c63a8125f2fbc5b2dff0c1347c65d",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/OBSERVER-CONFIG.json",
+    "bytes": 801,
+    "sha256": "18d69b4b497581f2dacf5961cd1f6f2f09b7ddb04409951c26de7b3dd9b5e4dc",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/resources.jsonl",
+    "bytes": 15763,
+    "sha256": "687e7289fa0f0e8bf9ea273fc11ac4479f37594be3c6ae463d80ff552b3236a5",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-000-144726Z.webm",
+    "bytes": 14196031,
+    "sha256": "8cb87bf3a8af9888eb2d559e9e3070f434e985e710fc9c929ca47cac66550773",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-001-150234Z.webm",
+    "bytes": 14858932,
+    "sha256": "c2b1925469427a5033e60c96eef79cf044cf8a32e04c12849952ac5b1e780021",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-002-151737Z.webm",
+    "bytes": 14691257,
+    "sha256": "bff5540961b1bd98f769ec0617edec092d169b674e5b9258cb6da1437851149a",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-003-153240Z.webm",
+    "bytes": 15107921,
+    "sha256": "e95820ce2d0d809504213131c369d32a023b9740ad05f63b5a0b5e2994084201",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-004-154743Z.webm",
+    "bytes": 15446209,
+    "sha256": "c078a0a5b52e05989380cc3173db05c6d0eb18ab074bc456187aee3267a22626",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-005-160247Z.webm",
+    "bytes": 16625883,
+    "sha256": "40982a3db21583f3684c4b6708b38cf92379eef770cdc447d3b7a8ce22222f79",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-006-161750Z.webm",
+    "bytes": 16315307,
+    "sha256": "5444f466ce0ccbed68df34d8c5b689669a42281285d997a662f17110703070c9",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-007-163253Z.webm",
+    "bytes": 14269332,
+    "sha256": "cd9bc1e88080ecf808e66ca6d647f8ff6f6044a59e56553875a072682c8185b4",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-008-164756Z.webm",
+    "bytes": 14407992,
+    "sha256": "0c930a6024d5fcf8e03b9dec8d7d9d85ec474d383259d2f06b0c86954c649726",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-009-170259Z.webm",
+    "bytes": 14436879,
+    "sha256": "7f4c16134253290754c554d374af08bfb69088eb4075aeaa264025f2ae8fd820",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-010-171802Z.webm",
+    "bytes": 14697629,
+    "sha256": "c8393e3f15e7fd143c5cdffd5571ac75941d1634b75dea96418092cb17c099a1",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-011-173306Z.webm",
+    "bytes": 15046934,
+    "sha256": "78726e51f528e33336c801d159e77a53bb6bcc38b984ca82e683372a61971b0a",
+    "in_manifest": true,
+    "manifest_match": true
+   },
+   {
+    "path": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-012-174809Z.webm",
+    "bytes": 9437184,
+    "sha256": "fc805720753ae9ab4433e095f9f59e48d130583529f4c5f643b2e14e90e74a70",
+    "in_manifest": true,
+    "manifest_match": true
+   }
+  ],
+  "checkpoints": {
+   "count": 20,
+   "first_at": "2026-12-27T14:47:02.383Z",
+   "last_at": "2026-12-27T17:57:02.392Z",
+   "monotonic": true,
+   "interval_max_s": 600.013,
+   "last_diag_time": "2026-12-27T17:57:02.392Z",
+   "last_fps": 57.02,
+   "offline_note": "device offline 2026-12-27T18:00:06Z; last checkpoint 17:57:02Z (delta 184s)"
+  },
+  "resources": {
+   "sample_count": 12,
+   "first_at": "2026-12-27T15:02:27.191591+00:00",
+   "last_at": "2026-12-27T17:47:27.467306+00:00",
+   "note_claimed_last": "2026-12-27T17:32:27Z",
+   "actual_last": "2026-12-27T17:47:27.467306+00:00",
+   "disc02_confirmed": true,
+   "ccdp_errors_plus_exceptions_total": 0
+  }
+ },
+ "segments": [
+  {
+   "segment": "seg-000-144726Z.webm",
+   "bytes": 14196031,
+   "sha256": "8cb87bf3a8af9888eb2d559e9e3070f434e985e710fc9c929ca47cac66550773",
+   "opened": true,
+   "decoded_frames": 901,
+   "declared_fps": 1.0,
+   "computed_duration_s": 901.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-000-144726Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-000-144726Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-000-144726Z-last.png"
+  },
+  {
+   "segment": "seg-001-150234Z.webm",
+   "bytes": 14858932,
+   "sha256": "c2b1925469427a5033e60c96eef79cf044cf8a32e04c12849952ac5b1e780021",
+   "opened": true,
+   "decoded_frames": 899,
+   "declared_fps": 1.0,
+   "computed_duration_s": 899.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-001-150234Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-001-150234Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-001-150234Z-last.png"
+  },
+  {
+   "segment": "seg-002-151737Z.webm",
+   "bytes": 14691257,
+   "sha256": "bff5540961b1bd98f769ec0617edec092d169b674e5b9258cb6da1437851149a",
+   "opened": true,
+   "decoded_frames": 899,
+   "declared_fps": 1.0,
+   "computed_duration_s": 899.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-002-151737Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-002-151737Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-002-151737Z-last.png"
+  },
+  {
+   "segment": "seg-003-153240Z.webm",
+   "bytes": 15107921,
+   "sha256": "e95820ce2d0d809504213131c369d32a023b9740ad05f63b5a0b5e2994084201",
+   "opened": true,
+   "decoded_frames": 899,
+   "declared_fps": 1.0,
+   "computed_duration_s": 899.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-003-153240Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-003-153240Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-003-153240Z-last.png"
+  },
+  {
+   "segment": "seg-004-154743Z.webm",
+   "bytes": 15446209,
+   "sha256": "c078a0a5b52e05989380cc3173db05c6d0eb18ab074bc456187aee3267a22626",
+   "opened": true,
+   "decoded_frames": 899,
+   "declared_fps": 1.0,
+   "computed_duration_s": 899.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-004-154743Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-004-154743Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-004-154743Z-last.png"
+  },
+  {
+   "segment": "seg-005-160247Z.webm",
+   "bytes": 16625883,
+   "sha256": "40982a3db21583f3684c4b6708b38cf92379eef770cdc447d3b7a8ce22222f79",
+   "opened": true,
+   "decoded_frames": 899,
+   "declared_fps": 1.0,
+   "computed_duration_s": 899.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-005-160247Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-005-160247Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-005-160247Z-last.png"
+  },
+  {
+   "segment": "seg-006-161750Z.webm",
+   "bytes": 16315307,
+   "sha256": "5444f466ce0ccbed68df34d8c5b689669a42281285d997a662f17110703070c9",
+   "opened": true,
+   "decoded_frames": 898,
+   "declared_fps": 1.0,
+   "computed_duration_s": 898.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-006-161750Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-006-161750Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-006-161750Z-last.png"
+  },
+  {
+   "segment": "seg-007-163253Z.webm",
+   "bytes": 14269332,
+   "sha256": "cd9bc1e88080ecf808e66ca6d647f8ff6f6044a59e56553875a072682c8185b4",
+   "opened": true,
+   "decoded_frames": 899,
+   "declared_fps": 1.0,
+   "computed_duration_s": 899.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-007-163253Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-007-163253Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-007-163253Z-last.png"
+  },
+  {
+   "segment": "seg-008-164756Z.webm",
+   "bytes": 14407992,
+   "sha256": "0c930a6024d5fcf8e03b9dec8d7d9d85ec474d383259d2f06b0c86954c649726",
+   "opened": true,
+   "decoded_frames": 899,
+   "declared_fps": 1.0,
+   "computed_duration_s": 899.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-008-164756Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-008-164756Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-008-164756Z-last.png"
+  },
+  {
+   "segment": "seg-009-170259Z.webm",
+   "bytes": 14436879,
+   "sha256": "7f4c16134253290754c554d374af08bfb69088eb4075aeaa264025f2ae8fd820",
+   "opened": true,
+   "decoded_frames": 899,
+   "declared_fps": 1.0,
+   "computed_duration_s": 899.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-009-170259Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-009-170259Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-009-170259Z-last.png"
+  },
+  {
+   "segment": "seg-010-171802Z.webm",
+   "bytes": 14697629,
+   "sha256": "c8393e3f15e7fd143c5cdffd5571ac75941d1634b75dea96418092cb17c099a1",
+   "opened": true,
+   "decoded_frames": 899,
+   "declared_fps": 1.0,
+   "computed_duration_s": 899.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-010-171802Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-010-171802Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-010-171802Z-last.png"
+  },
+  {
+   "segment": "seg-011-173306Z.webm",
+   "bytes": 15046934,
+   "sha256": "78726e51f528e33336c801d159e77a53bb6bcc38b984ca82e683372a61971b0a",
+   "opened": true,
+   "decoded_frames": 899,
+   "declared_fps": 1.0,
+   "computed_duration_s": 899.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-011-173306Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-011-173306Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-011-173306Z-last.png"
+  },
+  {
+   "segment": "seg-012-174809Z.webm",
+   "bytes": 9437184,
+   "sha256": "fc805720753ae9ab4433e095f9f59e48d130583529f4c5f643b2e14e90e74a70",
+   "opened": true,
+   "decoded_frames": 672,
+   "declared_fps": 1.0,
+   "computed_duration_s": 672.0,
+   "fully_decoded": true,
+   "first_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-012-174809Z-first.png",
+   "mid_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-012-174809Z-mid.png",
+   "last_frame": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT\\_frames\\seg-012-174809Z-last.png"
+  }
+ ],
+ "segment_starts": [
+  {
+   "segment": "seg-000-144726Z.webm",
+   "start_utc": "2026-12-27T14:47:26.webm"
+  },
+  {
+   "segment": "seg-001-150234Z.webm",
+   "start_utc": "2026-12-27T15:02:34.webm"
+  },
+  {
+   "segment": "seg-002-151737Z.webm",
+   "start_utc": "2026-12-27T15:17:37.webm"
+  },
+  {
+   "segment": "seg-003-153240Z.webm",
+   "start_utc": "2026-12-27T15:32:40.webm"
+  },
+  {
+   "segment": "seg-004-154743Z.webm",
+   "start_utc": "2026-12-27T15:47:43.webm"
+  },
+  {
+   "segment": "seg-005-160247Z.webm",
+   "start_utc": "2026-12-27T16:02:47.webm"
+  },
+  {
+   "segment": "seg-006-161750Z.webm",
+   "start_utc": "2026-12-27T16:17:50.webm"
+  },
+  {
+   "segment": "seg-007-163253Z.webm",
+   "start_utc": "2026-12-27T16:32:53.webm"
+  },
+  {
+   "segment": "seg-008-164756Z.webm",
+   "start_utc": "2026-12-27T16:47:56.webm"
+  },
+  {
+   "segment": "seg-009-170259Z.webm",
+   "start_utc": "2026-12-27T17:02:59.webm"
+  },
+  {
+   "segment": "seg-010-171802Z.webm",
+   "start_utc": "2026-12-27T17:18:02.webm"
+  },
+  {
+   "segment": "seg-011-173306Z.webm",
+   "start_utc": "2026-12-27T17:33:06.webm"
+  },
+  {
+   "segment": "seg-012-174809Z.webm",
+   "start_utc": "2026-12-27T17:48:09.webm"
+  }
+ ],
+ "segments_monotonic": true,
+ "checked_at_utc": "2026-12-28T17:50:52.663150+00:00"
+}

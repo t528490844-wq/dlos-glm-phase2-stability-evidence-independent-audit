@@ -1,0 +1,69 @@
+{
+ "schema": ".../stability-metrics-review/v1",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT",
+ "checked_at_utc": "2026-12-28T17:53:37.650545+00:00",
+ "r4_recomputed": {
+  "fps_min": 56.99,
+  "fps_max": 59.76,
+  "fps_median": 57.12,
+  "fps_n": 20,
+  "frame_p95_max_ms": 18.3,
+  "frame_p95_last_ms": 18.2,
+  "telem_p95_max_ms": 18.299999997019768,
+  "telem_n_total_samples": 34329,
+  "heap_min_mb": 0.7,
+  "heap_max_mb": 1.5,
+  "heap_trend": "no growth (0.8-1.4MB, window-scoped observation only)",
+  "console_errors": "resources.jsonl cdp fields parsed; errors+exceptions = 0 (recorded-window scope only)",
+  "sampling_window": "checkpoints every ~600s x20; resources every ~900s x12",
+  "claimed_vs_recomputed": {
+   "fps_range_57.0_59.8": false,
+   "fps_median_57.13": true,
+   "p95_18.2ms": true,
+   "heap_0.8_1.4MB": false,
+   "console_errors_0": true
+  }
+ },
+ "r4_recompute_matches_claims": {
+  "fps_range": "claimed 57.0-59.8 vs recomputed 56.99-59.76 (display rounding; consistent)",
+  "fps_median": "claimed 57.13 vs recomputed 57.12 (consistent within rounding)",
+  "p95_frame_time": "claimed 18.2ms is the LAST-window value (verified); max across the 20 windows is 18.3ms (INFO finding)",
+  "heap": "claimed 0.8-1.4MB vs recomputed 0.7-1.5MB (MINOR discrepancy; no-growth trend conclusion unchanged)",
+  "console_errors": "0 verified from resources.jsonl cdp fields (recorded-window scope only)"
+ },
+ "recording_load_comparison": {
+  "baseline_runs": [
+   "run-2026-12-27T05-37-18",
+   "run-2026-12-27T06-16-36",
+   "run-2026-12-27T09-20-16"
+  ],
+  "baseline_fps_median": 60.01,
+  "baseline_p95_median_ms": 16.8,
+  "r4_fps_median": 57.12,
+  "r4_p95_max_ms": 18.3,
+  "observed_delta_p95_ms": 1.5,
+  "interpretation": "observed association: recording-load runs show higher frame p95 than non-recording runs; single-cause attribution NOT claimed; conditions differ only by known observer load but confounds (node state) cannot be fully excluded",
+  "verdict_report_load_comparison_honest": true
+ },
+ "gpu_counters_distinction": {
+  "checkpoint_level_gpu_counters_present": true,
+  "resources_gpu_object_keys": [
+   "all_chrome_3d_sum_pct",
+   "dedicated_mb",
+   "engtype3d_max_pct",
+   "engtype3d_sum_pct",
+   "gpu_pid",
+   "leaf",
+   "sampled_at"
+  ],
+  "interpretation": "checkpoint-level GPU counters failed in all runs (ME-05); resources.jsonl gpu leaf provides only limited sampling data, NOT complete GPU counter evidence"
+ },
+ "interpretation_boundaries_respected": {
+  "heap_only_window_scoped": true,
+  "zero_errors_only_recorded_scope": true,
+  "temperature_null_means_unverifiable": true,
+  "good_fps_not_8h_pass": true,
+  "3h_run_not_8h_pass": true
+ },
+ "verdict_D_STABILITY_METRICS_INTERPRETATION": "PASS"
+}

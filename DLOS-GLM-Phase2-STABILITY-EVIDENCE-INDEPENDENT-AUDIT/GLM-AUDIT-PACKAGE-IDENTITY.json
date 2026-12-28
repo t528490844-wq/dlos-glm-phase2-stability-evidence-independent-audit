@@ -1,0 +1,60 @@
+{
+ "schema": ".../audit-package-identity/v1",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT",
+ "frozen_at_utc": "2026-12-28T17:53:37.678240+00:00",
+ "deliverable_count": 10,
+ "total_bytes": 68165,
+ "fingerprint_sha256": "6b6d17f0cfb7666d771cf5d02d184fb9c372c82dfb27190fc4eb91abf0b1a3e3",
+ "deliverables": [
+  {
+   "name": "GLM-AUDIT-EVIDENCE-INDEX.json",
+   "bytes": 12892,
+   "sha256": "a6c90e55fe324c7d2d6213bf72d57d839861cf455df881ccc21a49b71530e549"
+  },
+  {
+   "name": "GLM-E3-E4-VERDICT-REVIEW.json",
+   "bytes": 1567,
+   "sha256": "54478323471e348ddca8988e2b28447c8ef3b8cf7273065885e55d8799715be7"
+  },
+  {
+   "name": "GLM-HISTORICAL-MATRIX-CROSSCHECK.json",
+   "bytes": 1485,
+   "sha256": "8ced134ef288486be4b85f1b56bbe0655c47a1fc32229a77b336238f991846b5"
+  },
+  {
+   "name": "GLM-RUN-CONTINUITY-REVIEW.json",
+   "bytes": 3479,
+   "sha256": "09ac0f95e9e363fe5452d165e5bd15b0011f15d8d91c426b72baebc259b3a6ce"
+  },
+  {
+   "name": "GLM-RUN-IDENTITY-VERIFICATION.json",
+   "bytes": 10868,
+   "sha256": "0f75aaedd41ca62057075e200bbbf0645a440fd2122f0584a55ad2d6ac7d64fa"
+  },
+  {
+   "name": "GLM-RUN04-EVIDENCE-REVIEW.json",
+   "bytes": 6201,
+   "sha256": "fb1fd8c3c14b524a7bfe86e951687dcfa311772bd6923fc30f01db8710001908"
+  },
+  {
+   "name": "GLM-STABILITY-EVIDENCE-AUDIT-REPORT.md",
+   "bytes": 17740,
+   "sha256": "124dc095ababa622b7b68376c063e6bf7033e16b6ccd712a980e69db77816197"
+  },
+  {
+   "name": "GLM-STABILITY-METRICS-REVIEW.json",
+   "bytes": 2772,
+   "sha256": "399c4d3f2c21064dd82a0814367f23fb339ebcf938859f4df9ab566bdbc802fc"
+  },
+  {
+   "name": "GLM-VIDEO-SEGMENT-VERIFICATION.json",
+   "bytes": 8697,
+   "sha256": "412bab9ae561aa6cb4bbddce410372fdb5c8275d352e092657d42e76717f3c37"
+  },
+  {
+   "name": "README.md",
+   "bytes": 2464,
+   "sha256": "46627a88a770c05342c8201d75f22308e791909fa02b735505f4334ab9c37781"
+  }
+ ]
+}

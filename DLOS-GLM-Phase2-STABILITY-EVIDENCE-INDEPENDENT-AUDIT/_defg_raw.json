@@ -1,0 +1,117 @@
+{
+ "D": {
+  "fps_min": 56.99,
+  "fps_max": 59.76,
+  "fps_median": 57.12,
+  "fps_n": 20,
+  "frame_p95_max_ms": 18.3,
+  "frame_p95_last_ms": 18.2,
+  "telem_p95_max_ms": 18.299999997019768,
+  "telem_n_total_samples": 34329,
+  "heap_min_mb": 0.7,
+  "heap_max_mb": 1.5,
+  "heap_trend": "no growth (0.8-1.4MB, window-scoped observation only)",
+  "console_errors": "resources.jsonl cdp fields parsed; errors+exceptions = 0 (recorded-window scope only)",
+  "sampling_window": "checkpoints every ~600s x20; resources every ~900s x12",
+  "claimed_vs_recomputed": {
+   "fps_range_57.0_59.8": false,
+   "fps_median_57.13": true,
+   "p95_18.2ms": true,
+   "heap_0.8_1.4MB": false,
+   "console_errors_0": true
+  }
+ },
+ "D_base": {
+  "baseline_runs": [
+   "run-2026-12-27T05-37-18",
+   "run-2026-12-27T06-16-36",
+   "run-2026-12-27T09-20-16"
+  ],
+  "baseline_fps_median": 60.01,
+  "baseline_p95_median_ms": 16.8,
+  "r4_fps_median": 57.12,
+  "r4_p95_max_ms": 18.3,
+  "observed_delta_p95_ms": 1.5,
+  "interpretation": "observed association: recording-load runs show higher frame p95 than non-recording runs; single-cause attribution NOT claimed; conditions differ only by known observer load but confounds (node state) cannot be fully excluded",
+  "verdict_report_load_comparison_honest": true
+ },
+ "D_gpu": {
+  "checkpoint_level_gpu_counters_present": true,
+  "resources_gpu_object_keys": [
+   "all_chrome_3d_sum_pct",
+   "dedicated_mb",
+   "engtype3d_max_pct",
+   "engtype3d_sum_pct",
+   "gpu_pid",
+   "leaf",
+   "sampled_at"
+  ],
+  "interpretation": "checkpoint-level GPU counters failed in all runs (ME-05); resources.jsonl gpu leaf provides only limited sampling data, NOT complete GPU counter evidence"
+ },
+ "EF": {
+  "E3_TEST_STATUS": "NOT_EXECUTED",
+  "E3_TEST_STATUS_BASIS": "max recomputed single-run valid duration = 3.2316h (R3); no run reached 8h; windows disjoint; durations not cumulative",
+  "E3_REPORT_AUDIT_STATUS": "PASS",
+  "E3_REPORT_AUDIT_BASIS": "STABILITY-VERDICT.md verdict NOT_EXECUTED is correct and supported by raw data; its two factual detail discrepancies (R2 checkpoint count 1 vs 4; R4 last resource sample 17:32:27Z vs 17:47:27Z) are registered by the developer as DISC-01/DISC-02 + ME-03/ME-09 and do not affect the E3 verdict",
+  "cumulative_8h_claim_found": false,
+  "owner_exemption_granted": false,
+  "E4_TEST_STATUS": "NOT_EXECUTED",
+  "E4_BASIS": "no recovery-test evidence meeting original acceptance standard; R3 page deaths were device-level events with recovery mechanism unavailable; R4 had 0 page deaths (no recovery sample); no E4 run performed",
+  "e4_misrepresented_as_pass": false,
+  "missing_evidence_register_independently_confirmed_ids": [
+   "ME-01",
+   "ME-02",
+   "ME-03",
+   "ME-04",
+   "ME-05",
+   "ME-06",
+   "ME-07",
+   "ME-08",
+   "ME-09",
+   "ME-10",
+   "ME-11",
+   "ME-12",
+   "ME-13"
+  ],
+  "missing_evidence_register_count": 13
+ },
+ "G": {
+  "matrix_path": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Round03-Phase2-STABILITY-EVIDENCE-FREEZE-01\\input\\11-tests\\acceptance-matrix.md",
+  "matrix_sha256": "6552e573de20d7ceaa7d0ec055696c3a78bc659a9318086bdec99e9835e86fa8",
+  "token_counts_raw": {
+   "PASS": 32,
+   "PARTIAL": 8,
+   "FAIL": 2,
+   "BLOCKED": 2,
+   "NOT_EXECUTED": 8,
+   "INCOMPLETE": 0
+  },
+  "matrix_record_claim": {
+   "PASS": 29,
+   "PARTIAL": 4,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT_EXECUTED": 4,
+   "total": 37
+  },
+  "E3_line": [
+   "| E3 | 8h 稳定性长测 | NOT_EXECUTED | 四次部分运行（29m/33m/3h14m/3h10m）全部如实封存（08-stability/STABILITY-VERDICT.md §一）；Owner 2026-12-28 指示停止重试；**不累计、不冒充 8h** |",
+   "- PASS：32 · PARTIAL：4（A6/D3/D6/E6）· FAIL：0 · BLOCKED：0 · NOT_EXECUTED：3（A4/A5/E3+E4 中长测 2 项）",
+   "- 定稿说明：E3/E4 以 2026-12-28 STABILITY-VERDICT.md 定稿（Owner 指示停止重试，四次部分运行封存，不冒充 8h）；"
+  ],
+  "E4_line": [
+   "| E4 | 异常恢复（页面死亡→重载计数） | NOT_EXECUTED | 机制实装（v2 脚本 relaunches/recoveries 计数）但无有效观测样本：第 4 轮 0 次页面死亡；第 3 轮 27 次死亡均为设备级休眠事件、恢复当时不可用 |",
+   "- PASS：32 · PARTIAL：4（A6/D3/D6/E6）· FAIL：0 · BLOCKED：0 · NOT_EXECUTED：3（A4/A5/E3+E4 中长测 2 项）",
+   "- 定稿说明：E3/E4 以 2026-12-28 STABILITY-VERDICT.md 定稿（Owner 指示停止重试，四次部分运行封存，不冒充 8h）；"
+  ],
+  "manual_visual_lines": [
+   "| E1 | 视觉回归工具 + 8 态基线 | PASS | 06-visual-regression/visual-regression.mjs + baselines/v0.2.5（8 态） |",
+   "| E2 | 视觉回归执行报告（v0.2.5↔v0.2.6） | PASS | report-v0.2.5-vs-v0.2.6.json：8/8 PASS（一致率 0.96-0.9997）+ 8 张 diff 图 |"
+  ],
+  "cross": {
+   "matrix_sha256_in_freeze": "6552e573de20d7ceaa7d0ec055696c3a78bc659a9318086bdec99e9835e86fa8",
+   "final_closure_copy": null
+  }
+ },
+ "checked_at_utc": "2026-12-28T17:51:47.365702+00:00"
+}

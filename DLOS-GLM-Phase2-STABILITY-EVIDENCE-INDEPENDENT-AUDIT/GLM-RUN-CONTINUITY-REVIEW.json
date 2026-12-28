@@ -1,0 +1,126 @@
+{
+ "schema": ".../run-continuity-review/v1",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT",
+ "generated_at_utc": "2026-12-28T17:49:53.542242+00:00",
+ "runs_summary": {
+  "run-2026-12-27T05-37-18": {
+   "checkpoint_count": 4,
+   "dead_checkpoints": 0,
+   "valid_checkpoints": 4,
+   "first_valid_at": "2026-12-27T05:37:22.872Z",
+   "last_valid_at": "2026-12-27T06:06:27.962Z",
+   "recomputed_valid_hours": 0.4847,
+   "interval_stats": {
+    "n": 3,
+    "min_s": 581.506,
+    "max_s": 582.052,
+    "median_s": 581.532
+   }
+  },
+  "run-2026-12-27T06-16-36": {
+   "checkpoint_count": 4,
+   "dead_checkpoints": 0,
+   "valid_checkpoints": 4,
+   "first_valid_at": "2026-12-27T06:16:40.497Z",
+   "last_valid_at": "2026-12-27T06:45:45.594Z",
+   "recomputed_valid_hours": 0.4847,
+   "interval_stats": {
+    "n": 3,
+    "min_s": 581.518,
+    "max_s": 582.059,
+    "median_s": 581.52
+   }
+  },
+  "run-2026-12-27T09-20-16": {
+   "checkpoint_count": 48,
+   "dead_checkpoints": 27,
+   "valid_checkpoints": 21,
+   "first_valid_at": "2026-12-27T09:20:22.203Z",
+   "last_valid_at": "2026-12-27T12:34:15.864Z",
+   "recomputed_valid_hours": 3.2316,
+   "interval_stats": {
+    "n": 20,
+    "min_s": 581.514,
+    "max_s": 582.104,
+    "median_s": 581.524
+   }
+  },
+  "run-2026-12-27T14-46-57": {
+   "checkpoint_count": 20,
+   "dead_checkpoints": 0,
+   "valid_checkpoints": 20,
+   "first_valid_at": "2026-12-27T14:47:02.383Z",
+   "last_valid_at": "2026-12-27T17:57:02.392Z",
+   "recomputed_valid_hours": 3.1667,
+   "interval_stats": {
+    "n": 19,
+    "min_s": 599.987,
+    "max_s": 600.013,
+    "median_s": 600.002
+   }
+  }
+ },
+ "windows": [
+  {
+   "run": "run-2026-12-27T05-37-18",
+   "start_utc": "2026-12-27T05:37:22.872000+00:00",
+   "end_utc": "2026-12-27T06:06:27.962000+00:00"
+  },
+  {
+   "run": "run-2026-12-27T06-16-36",
+   "start_utc": "2026-12-27T06:16:40.497000+00:00",
+   "end_utc": "2026-12-27T06:45:45.594000+00:00"
+  },
+  {
+   "run": "run-2026-12-27T09-20-16",
+   "start_utc": "2026-12-27T09:20:22.203000+00:00",
+   "end_utc": "2026-12-27T12:34:15.864000+00:00"
+  },
+  {
+   "run": "run-2026-12-27T14-46-57",
+   "start_utc": "2026-12-27T14:47:02.383000+00:00",
+   "end_utc": "2026-12-27T17:57:02.392000+00:00"
+  }
+ ],
+ "windows_overlap": [],
+ "gaps_between_runs": [
+  {
+   "between": [
+    "run-2026-12-27T05-37-18",
+    "run-2026-12-27T06-16-36"
+   ],
+   "gap_h": 0.17
+  },
+  {
+   "between": [
+    "run-2026-12-27T06-16-36",
+    "run-2026-12-27T09-20-16"
+   ],
+   "gap_h": 2.577
+  },
+  {
+   "between": [
+    "run-2026-12-27T09-20-16",
+    "run-2026-12-27T14-46-57"
+   ],
+   "gap_h": 2.213
+  }
+ ],
+ "max_single_run_valid_hours": 3.2316,
+ "any_single_run_reached_8h": false,
+ "cross_run_continuity_evidence": "none - disjoint windows with large between-gaps; four independent instances",
+ "answers": {
+  "four_independent_instances": true,
+  "any_completed_8h": false,
+  "cross_run_continuous": false,
+  "R3_27_page_deaths_effect": "R3 valid window ends at last live checkpoint 2026-12-27T12:34:15.864Z; the 27 dead checkpoints are excluded from valid time; page-dead period not counted as valid runtime",
+  "R4_offline_effect": "R4 valid window ends at last checkpoint 2026-12-27T17:57:02.392Z; device offline at 2026-12-27T18:00:06Z truncates the run; offline period not counted",
+  "unsupported_time_accrual_found": false
+ },
+ "known_claims_recomputed": {
+  "R1_29min": true,
+  "R2_33min": false,
+  "R3_3h14m": true,
+  "R4_3h10m": true
+ }
+}

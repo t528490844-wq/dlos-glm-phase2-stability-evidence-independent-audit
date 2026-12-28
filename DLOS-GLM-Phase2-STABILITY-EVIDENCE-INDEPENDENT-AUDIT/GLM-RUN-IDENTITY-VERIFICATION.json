@@ -1,0 +1,451 @@
+{
+ "schema": ".../run-identity-verification/v1",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT",
+ "generated_at_utc": "2026-12-28T17:49:53.542242+00:00",
+ "method": "independent parse of checkpoints.jsonl diag.version/ua/res per run; NOTE jsons and RUN-INDEX read as claims and cross-checked",
+ "runs": {
+  "run-2026-12-27T05-37-18": {
+   "dir_files": [
+    "SUPERSEDED-NOTE.json",
+    "checkpoints.jsonl"
+   ],
+   "checkpoint_count": 4,
+   "dead_checkpoints": 0,
+   "valid_checkpoints": 4,
+   "versions_seen": [
+    "\"v0.2.5\""
+   ],
+   "first_valid_at": "2026-12-27T05:37:22.872Z",
+   "last_valid_at": "2026-12-27T06:06:27.962Z",
+   "recomputed_valid_hours": 0.4847,
+   "interval_stats": {
+    "n": 3,
+    "min_s": 581.506,
+    "max_s": 582.052,
+    "median_s": 581.532
+   },
+   "big_gaps_over_120s": [
+    {
+     "after": "2026-12-27T05:37:22.872Z",
+     "before": "2026-12-27T05:47:04.924Z",
+     "gap_s": 582.052
+    },
+    {
+     "after": "2026-12-27T05:47:04.924Z",
+     "before": "2026-12-27T05:56:46.456Z",
+     "gap_s": 581.532
+    },
+    {
+     "after": "2026-12-27T05:56:46.456Z",
+     "before": "2026-12-27T06:06:27.962Z",
+     "gap_s": 581.506
+    }
+   ],
+   "fps_min": 59.58,
+   "fps_max": 60.01,
+   "note_files": [
+    "SUPERSEDED-NOTE.json"
+   ],
+   "run_index_entry_present": true,
+   "diag_last": {
+    "version": "v0.2.5",
+    "state": "SPEAKING",
+    "particles": 52000,
+    "fps": 61,
+    "low": false,
+    "weights": {
+     "f0": 0.36964625872450096,
+     "f1": 0.35043019145045384,
+     "f2": 0.279923549825045,
+     "beam": 0.8078393272595287,
+     "scale": 1
+    },
+    "res": [
+     1280,
+     720
+    ],
+    "dpr": 1,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "telem": {
+     "n": 1788,
+     "avg": 16.784899328859268,
+     "p50": 16.699999999254942,
+     "p95": 16.800000000745058,
+     "p99": 27.699999999254942,
+     "min": 5.5,
+     "max": 49.90000000037253,
+     "approx_fps": 59.57736060297013
+    }
+   }
+  },
+  "run-2026-12-27T06-16-36": {
+   "dir_files": [
+    "INTERRUPTED-NOTE.json",
+    "checkpoints.jsonl"
+   ],
+   "checkpoint_count": 4,
+   "dead_checkpoints": 0,
+   "valid_checkpoints": 4,
+   "versions_seen": [
+    "\"v0.2.6\""
+   ],
+   "first_valid_at": "2026-12-27T06:16:40.497Z",
+   "last_valid_at": "2026-12-27T06:45:45.594Z",
+   "recomputed_valid_hours": 0.4847,
+   "interval_stats": {
+    "n": 3,
+    "min_s": 581.518,
+    "max_s": 582.059,
+    "median_s": 581.52
+   },
+   "big_gaps_over_120s": [
+    {
+     "after": "2026-12-27T06:16:40.497Z",
+     "before": "2026-12-27T06:26:22.556Z",
+     "gap_s": 582.059
+    },
+    {
+     "after": "2026-12-27T06:26:22.556Z",
+     "before": "2026-12-27T06:36:04.074Z",
+     "gap_s": 581.518
+    },
+    {
+     "after": "2026-12-27T06:36:04.074Z",
+     "before": "2026-12-27T06:45:45.594Z",
+     "gap_s": 581.52
+    }
+   ],
+   "fps_min": 59.69,
+   "fps_max": 60.01,
+   "note_files": [
+    "INTERRUPTED-NOTE.json"
+   ],
+   "run_index_entry_present": true,
+   "diag_last": {
+    "version": "v0.2.6",
+    "state": "SPEAKING",
+    "particles": 52000,
+    "fps": 59,
+    "low": false,
+    "weights": {
+     "f0": 0.3834685533004577,
+     "f1": 0.37083453106258046,
+     "f2": 0.24569691563696172,
+     "beam": 0.8736597776212274,
+     "scale": 1
+    },
+    "res": [
+     1280,
+     720
+    ],
+    "dpr": 1,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "telem": {
+     "n": 1791,
+     "avg": 16.754550530430134,
+     "p50": 16.699999999254942,
+     "p95": 16.800000000745058,
+     "p99": 17,
+     "min": 4.599999999627471,
+     "max": 49.90000000037253,
+     "approx_fps": 59.685277631516826
+    }
+   }
+  },
+  "run-2026-12-27T09-20-16": {
+   "dir_files": [
+    "INTERRUPTED-NOTE.json",
+    "checkpoints.jsonl",
+    "desktop-recording",
+    "summary.json"
+   ],
+   "checkpoint_count": 48,
+   "dead_checkpoints": 27,
+   "valid_checkpoints": 21,
+   "versions_seen": [
+    "\"v0.2.6\"",
+    "null"
+   ],
+   "first_valid_at": "2026-12-27T09:20:22.203Z",
+   "last_valid_at": "2026-12-27T12:34:15.864Z",
+   "recomputed_valid_hours": 3.2316,
+   "interval_stats": {
+    "n": 20,
+    "min_s": 581.514,
+    "max_s": 582.104,
+    "median_s": 581.524
+   },
+   "big_gaps_over_120s": [
+    {
+     "after": "2026-12-27T09:20:22.203Z",
+     "before": "2026-12-27T09:30:04.161Z",
+     "gap_s": 581.958
+    },
+    {
+     "after": "2026-12-27T09:30:04.161Z",
+     "before": "2026-12-27T09:39:45.675Z",
+     "gap_s": 581.514
+    },
+    {
+     "after": "2026-12-27T09:39:45.675Z",
+     "before": "2026-12-27T09:49:27.199Z",
+     "gap_s": 581.524
+    },
+    {
+     "after": "2026-12-27T09:49:27.199Z",
+     "before": "2026-12-27T09:59:09.272Z",
+     "gap_s": 582.073
+    },
+    {
+     "after": "2026-12-27T09:59:09.272Z",
+     "before": "2026-12-27T10:08:50.793Z",
+     "gap_s": 581.521
+    },
+    {
+     "after": "2026-12-27T10:08:50.793Z",
+     "before": "2026-12-27T10:18:32.310Z",
+     "gap_s": 581.517
+    },
+    {
+     "after": "2026-12-27T10:18:32.310Z",
+     "before": "2026-12-27T10:28:14.278Z",
+     "gap_s": 581.968
+    },
+    {
+     "after": "2026-12-27T10:28:14.278Z",
+     "before": "2026-12-27T10:37:55.801Z",
+     "gap_s": 581.523
+    },
+    {
+     "after": "2026-12-27T10:37:55.801Z",
+     "before": "2026-12-27T10:47:37.318Z",
+     "gap_s": 581.517
+    },
+    {
+     "after": "2026-12-27T10:47:37.318Z",
+     "before": "2026-12-27T10:57:19.239Z",
+     "gap_s": 581.921
+    }
+   ],
+   "fps_min": 59.53,
+   "fps_max": 60.01,
+   "note_files": [
+    "INTERRUPTED-NOTE.json",
+    "summary.json"
+   ],
+   "run_index_entry_present": true,
+   "diag_last": {
+    "version": "v0.2.6",
+    "state": "CONFIRM",
+    "particles": 52000,
+    "fps": 61,
+    "low": false,
+    "weights": {
+     "f0": 0.25,
+     "f1": 0.75,
+     "f2": 0,
+     "beam": 0,
+     "scale": 1
+    },
+    "res": [
+     1280,
+     720
+    ],
+    "dpr": 1,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "telem": {
+     "n": 1786,
+     "avg": 16.797144456886482,
+     "p50": 16.699999999254942,
+     "p95": 16.800000000745058,
+     "p99": 27.799999997019768,
+     "min": 5.5,
+     "max": 39,
+     "approx_fps": 59.533928672621535
+    }
+   }
+  },
+  "run-2026-12-27T14-46-57": {
+   "dir_files": [
+    "COMPLETION-NOTE.json",
+    "checkpoints.jsonl",
+    "desktop-recording"
+   ],
+   "checkpoint_count": 20,
+   "dead_checkpoints": 0,
+   "valid_checkpoints": 20,
+   "versions_seen": [
+    "\"v0.2.6\""
+   ],
+   "first_valid_at": "2026-12-27T14:47:02.383Z",
+   "last_valid_at": "2026-12-27T17:57:02.392Z",
+   "recomputed_valid_hours": 3.1667,
+   "interval_stats": {
+    "n": 19,
+    "min_s": 599.987,
+    "max_s": 600.013,
+    "median_s": 600.002
+   },
+   "big_gaps_over_120s": [
+    {
+     "after": "2026-12-27T14:47:02.383Z",
+     "before": "2026-12-27T14:57:02.393Z",
+     "gap_s": 600.01
+    },
+    {
+     "after": "2026-12-27T14:57:02.393Z",
+     "before": "2026-12-27T15:07:02.389Z",
+     "gap_s": 599.996
+    },
+    {
+     "after": "2026-12-27T15:07:02.389Z",
+     "before": "2026-12-27T15:17:02.395Z",
+     "gap_s": 600.006
+    },
+    {
+     "after": "2026-12-27T15:17:02.395Z",
+     "before": "2026-12-27T15:27:02.392Z",
+     "gap_s": 599.997
+    },
+    {
+     "after": "2026-12-27T15:27:02.392Z",
+     "before": "2026-12-27T15:37:02.387Z",
+     "gap_s": 599.995
+    },
+    {
+     "after": "2026-12-27T15:37:02.387Z",
+     "before": "2026-12-27T15:47:02.384Z",
+     "gap_s": 599.997
+    },
+    {
+     "after": "2026-12-27T15:47:02.384Z",
+     "before": "2026-12-27T15:57:02.397Z",
+     "gap_s": 600.013
+    },
+    {
+     "after": "2026-12-27T15:57:02.397Z",
+     "before": "2026-12-27T16:07:02.386Z",
+     "gap_s": 599.989
+    },
+    {
+     "after": "2026-12-27T16:07:02.386Z",
+     "before": "2026-12-27T16:17:02.397Z",
+     "gap_s": 600.011
+    },
+    {
+     "after": "2026-12-27T16:17:02.397Z",
+     "before": "2026-12-27T16:27:02.388Z",
+     "gap_s": 599.991
+    }
+   ],
+   "fps_min": 56.99,
+   "fps_max": 59.76,
+   "note_files": [
+    "COMPLETION-NOTE.json"
+   ],
+   "run_index_entry_present": true,
+   "diag_last": {
+    "version": "v0.2.6",
+    "state": "CONFIRM",
+    "particles": 52000,
+    "fps": 58,
+    "low": false,
+    "weights": {
+     "f0": 0.25,
+     "f1": 0.75,
+     "f2": 0,
+     "beam": 0,
+     "scale": 1
+    },
+    "res": [
+     1280,
+     720
+    ],
+    "dpr": 1,
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "telem": {
+     "n": 1711,
+     "avg": 17.53798947983635,
+     "p50": 17.5,
+     "p95": 18.200000002980232,
+     "p99": 18.5,
+     "min": 16.899999998509884,
+     "max": 19.099999994039536,
+     "approx_fps": 57.01907856369242
+    }
+   }
+  }
+ },
+ "identity_facts": {
+  "run-2026-12-27T05-37-18": {
+   "versions": [
+    "\"v0.2.5\""
+   ],
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "res": [
+    1280,
+    720
+   ],
+   "gpu_seen_in_checkpoints": true
+  },
+  "run-2026-12-27T06-16-36": {
+   "versions": [
+    "\"v0.2.6\""
+   ],
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "res": [
+    1280,
+    720
+   ],
+   "gpu_seen_in_checkpoints": true
+  },
+  "run-2026-12-27T09-20-16": {
+   "versions": [
+    "\"v0.2.6\"",
+    "null"
+   ],
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "res": [
+    1280,
+    720
+   ],
+   "gpu_seen_in_checkpoints": true
+  },
+  "run-2026-12-27T14-46-57": {
+   "versions": [
+    "\"v0.2.6\""
+   ],
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "res": [
+    1280,
+    720
+   ],
+   "gpu_seen_in_checkpoints": true
+  }
+ },
+ "gpu_counter_probe": {
+  "run-2026-12-27T05-37-18": {
+   "has_gpu_counter_fields": true
+  },
+  "run-2026-12-27T06-16-36": {
+   "has_gpu_counter_fields": true
+  },
+  "run-2026-12-27T09-20-16": {
+   "has_gpu_counter_fields": true
+  },
+  "run-2026-12-27T14-46-57": {
+   "has_gpu_counter_fields": true
+  }
+ },
+ "answers": {
+  "same_version_all_four": false,
+  "R1_version": "v0.2.5 (mismatch-load, per diag.version in checkpoints)",
+  "R2_R3_R4_version": "['\"v0.2.6\"', 'null']",
+  "same_target": true,
+  "same_conditions": false,
+  "R4_extra_condition": "desktop recording observer load (1fps GDI + VP9)",
+  "v0.2.6_partial_evidence_runs": [],
+  "version_basis": "diag.version fields inside checkpoints (in-run evidence), NOT filenames/dirnames"
+ },
+ "run_index_claims_crosschecked": true
+}

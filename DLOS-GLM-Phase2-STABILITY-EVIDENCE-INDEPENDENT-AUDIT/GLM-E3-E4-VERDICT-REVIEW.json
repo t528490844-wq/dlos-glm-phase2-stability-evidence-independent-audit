@@ -1,0 +1,33 @@
+{
+ "E3_TEST_STATUS": "NOT_EXECUTED",
+ "E3_TEST_STATUS_BASIS": "max recomputed single-run valid duration = 3.2316h (R3); no run reached 8h; windows disjoint; durations not cumulative",
+ "E3_REPORT_AUDIT_STATUS": "PASS",
+ "E3_REPORT_AUDIT_BASIS": "STABILITY-VERDICT.md verdict NOT_EXECUTED is correct and supported by raw data; its two factual detail discrepancies (R2 checkpoint count 1 vs 4; R4 last resource sample 17:32:27Z vs 17:47:27Z) are registered by the developer as DISC-01/DISC-02 + ME-03/ME-09 and do not affect the E3 verdict",
+ "cumulative_8h_claim_found": false,
+ "owner_exemption_granted": false,
+ "E4_TEST_STATUS": "NOT_EXECUTED",
+ "E4_BASIS": "no recovery-test evidence meeting original acceptance standard; R3 page deaths were device-level events with recovery mechanism unavailable; R4 had 0 page deaths (no recovery sample); no E4 run performed",
+ "e4_misrepresented_as_pass": false,
+ "missing_evidence_register_independently_confirmed_ids": [
+  "ME-01",
+  "ME-02",
+  "ME-03",
+  "ME-04",
+  "ME-05",
+  "ME-06",
+  "ME-07",
+  "ME-08",
+  "ME-09",
+  "ME-10",
+  "ME-11",
+  "ME-12",
+  "ME-13"
+ ],
+ "missing_evidence_register_count": 13,
+ "schema": ".../e3-e4-verdict-review/v1",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT",
+ "checked_at_utc": "2026-12-28T17:53:37.651058+00:00",
+ "verdict_E_E3_VERDICT": "PASS",
+ "verdict_F_E4_STATUS": "PASS",
+ "note": "E3_TEST_STATUS=NOT_EXECUTED and E4_TEST_STATUS=NOT_EXECUTED remain; audit PASS refers to report/history verification only; Owner decides any exemption"
+}
